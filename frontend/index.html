@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workroom | AI Projects & Services</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<aside class="sidebar" aria-label="Main navigation">
+  <a class="brand" href="#home"><span class="brand-mark">W</span><span>workroom<small>Freelance marketplace</small></span></a>
+  <nav id="sideNav"></nav>
+  <div class="sidebar-bottom"><span>Workroom / Sri Lanka</span><small>AI projects & services</small></div>
+</aside>
+<div class="app-shell">
+<header class="topbar">
+  <button id="menuToggle" class="btn btn-light mobile-menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+  <div class="breadcrumb">Workroom / <span id="pageCrumb">Home</span></div>
+  <div class="nav-actions"><span id="accountLabel" class="account-label hidden"></span><a class="btn btn-light hidden" id="dashboardLink" href="#dashboard">Overview</a><button class="btn btn-light" id="loginOpen">Sign in</button><button class="btn btn-dark" id="registerOpen">Register</button><button class="btn btn-light hidden" id="logoutBtn">Sign out</button></div>
+</header>
+<main id="mainContent">
+<section class="section hidden" id="dashboard" aria-label="Account dashboard"></section>
+<section class="section home-view" id="home">
+  <div class="hero"><div><p class="eyebrow">AI FREELANCE MARKETPLACE</p><h1>Find expertise for your next project.</h1><p class="hero-text">Browse AI projects, compare freelancers and manage your work from proposal to completion.</p><div class="hero-buttons"><a class="btn btn-dark" href="#projects">Browse projects</a><a class="btn btn-light" href="#freelancers">Find freelancers</a></div></div><div class="hero-aside"><p class="eyebrow">HOW IT WORKS</p><ol><li><strong>Publish a project</strong><span>Set your budget, deadline and required skills.</span></li><li><strong>Compare proposals</strong><span>Review quotes and freelancer experience.</span></li><li><strong>Manage the assignment</strong><span>Track progress, payments and reviews.</span></li></ol></div></div>
+  <div class="home-heading"><h2>Explore Workroom</h2></div><div class="home-links"><a href="#projects"><strong>Projects</strong><span>Browse open opportunities.</span><b>Browse →</b></a><a href="#freelancers"><strong>Freelancers</strong><span>Search profiles and technical skills.</span><b>Find talent →</b></a><a href="#services"><strong>Services</strong><span>Explore AI service categories.</span><b>View services →</b></a></div>
+  <div class="home-register" id="homeRegister"><h2>Ready to get started?</h2><button class="btn btn-dark" id="footerRegister">Create an account</button></div>
+</section>
+<section class="section hidden" id="projects"><div class="section-heading"><div><p class="eyebrow">MARKETPLACE</p><h1>Open projects</h1><p class="muted">Find opportunities by title, description or skill.</p></div><div class="search-wrap"><input id="projectSearch" aria-label="Search projects" placeholder="Search projects"><button class="btn btn-dark" id="searchBtn">Search</button></div></div><div id="projectList" class="project-grid"><div class="empty">Loading projects...</div></div></section>
+<section class="section hidden" id="freelancers"><div class="section-heading"><div><p class="eyebrow">MARKETPLACE</p><h1>Freelancers</h1><p class="muted">Search the directory by name or skill.</p></div><input id="freelancerSearch" class="search-input" aria-label="Search freelancers" placeholder="Search freelancers"></div><div id="freelancerList" class="people-grid"><div class="empty">Loading freelancers...</div></div></section>
+<section class="section hidden" id="services"><div class="section-heading"><div><p class="eyebrow">MARKETPLACE</p><h1>Service catalogue</h1><p class="muted">Available AI service categories.</p></div></div><div id="serviceList" class="service-grid"></div></section>
+</main><footer><span>Workroom © 2026</span><span>AI Projects & Services Freelancing Platform</span></footer></div>
+<div class="modal hidden" id="authModal"><div class="modal-card"><button class="modal-close" id="modalClose" aria-label="Close sign-in form">×</button><p class="eyebrow" id="modalEyebrow">WELCOME BACK</p><h2 id="modalTitle">Log in</h2><form id="authForm"><div id="registerFields" class="hidden"><label>Account type<select name="role" id="roleSelect"><option value="Freelancer">Freelancer</option><option value="Client">Client</option></select></label><div id="clientTypeWrap" class="hidden"><label>Client type<select name="type"><option>Individual</option><option>Organization</option></select></label></div><label>Your name<input name="name" required maxlength="120"></label><label id="contactWrap" class="hidden">Contact person<input name="contact_name" maxlength="100"></label><label>Phone<input name="phone" required maxlength="20"></label><label>Short bio (freelancers)<textarea name="bio" maxlength="500"></textarea></label></div><label>Email<input type="email" name="email" required></label><label>Password<input type="password" name="password" minlength="8" required></label><button class="btn btn-dark full" type="submit" id="authSubmit">Log in</button><p class="form-switch" id="formSwitch">New here? <a href="#" id="switchAuth">Create an account</a></p></form><p class="form-message" id="authMessage"></p></div></div>
+<div class="toast hidden" id="toast" role="status"></div>
+<dialog id="workDialog"><button class="btn btn-light" id="workClose">Close</button><div id="workContent"></div></dialog>
+<script src="assets/js/api.js"></script><script src="assets/js/app.js"></script><script src="assets/js/dashboard.js"></script>
+</body></html>
